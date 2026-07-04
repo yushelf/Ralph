@@ -1,0 +1,14 @@
+# 个人/本地配置（Claude Code 本地设置，非 Ralph 的一部分）
+.claude/
+
+# Ralph 运行时生成的状态文件（每次运行自动产生，不应入库）
+.ralph/.last-branch
+.ralph/run.log
+.ralph/archive/
+.ralph/progress.txt
+.ralph/prd.json
+
+# 编辑器/系统杂物
+.DS_Store
+Thumbs.db
+*.swp
